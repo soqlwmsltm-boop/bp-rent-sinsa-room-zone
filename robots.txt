@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://sinsa-room-zone.xyz/sitemap.xml
-Sitemap: https://sinsa-room-zone.xyz/sitemap-pages.xml
 Sitemap: https://sinsa-room-zone.xyz/sitemap-index.xml
+
+Sitemap: https://sinsa-room-zone.xyz/sitemap-pages.xml
